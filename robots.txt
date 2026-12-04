@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jannahworksapp.github.io/ahmed-saeed-adhan/sitemap.xml
